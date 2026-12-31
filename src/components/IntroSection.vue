@@ -99,6 +99,8 @@
 
   .years {
     font-size: clamp(72px, 6.6vw, 96px);
+    margin-top: -35px;
+    display: inline-block;
   }
 
   .rest {

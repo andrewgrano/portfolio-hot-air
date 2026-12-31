@@ -37,8 +37,20 @@ const projects = [
     image: '/portfolio/timescroll.png',
     alt: 'Screenshot of TimeScroll Studio',
     paragraphs: [
-      'TimeScroll studio allows users to scroll through time in their browser and experience the real distance between events. Create, explore, and share beautiful timelines that make history and stories visual and interactive.',
-      'This full-stack web application was created solely by Andrew, primarily using AI development tools and Supabase as the back end.',
+      'TimeScroll Studio lets anyone create interactive timelines that are drawn to scale, so you can feel the passage of time as you scroll.',
+      'Andrew took this product from idea to production on his own: the concept, the Figma designs, and the full-stack app (including accounts, a timeline editor, and sharing by link). Built with React, Supabase, and a custom design system called TimeScroll UI.',
+    ],
+  },
+  {
+    id: 'timescroll-ui',
+    title: 'TimeScroll UI Design System',
+    role: 'Design + Development',
+    href: 'https://andrewgrano.github.io/timescroll-ui/?path=/docs/introduction--docs',
+    image: '/portfolio/timescroll-ui.png',
+    alt: 'Screenshot of the TimeScroll UI Storybook documentation',
+    paragraphs: [
+      'The open-source React design system behind TimeScroll Studio, published on npm. Its centerpiece is a timeline component that handles the hard parts: dates back to BC, zooming from centuries to months, labels that move apart when events crowd together, and full keyboard support.',
+      'Andrew designed the system in Figma, defined the tokens that design and code share,  shaped how each component works for the developers using it, and created the Storybook documentation.',
     ],
   },
   {
